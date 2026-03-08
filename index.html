@@ -1,374 +1,610 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" type="text/css" href="styles.css" />
     <link rel="stylesheet" type="text/css" href="carousel.css" />
-    <title>PortFolio</title>
+    <title>Mateus Rumão | Full Stack Developer</title>
   </head>
 
   <body>
+    <!-- Navbar -->
     <header class="header">
-      <a href="#inicio" class="header-text">INÍCIO</a>
-      <a href="#projetos" class="header-text">PROJETOS</a>
-      <a href="#habilidades" class="header-text">HABILIDADES</a>
-      <a href="#contatos" class="header-text">CONTATOS</a>
+      <a href="#inicio" class="header-text">Início</a>
+      <a href="#sobre" class="header-text">Sobre Mim</a>
+      <a href="#experiencia" class="header-text">Experiência</a>
+      <a href="#habilidades" class="header-text">Habilidades</a>
+      <a href="#projetos" class="header-text">Projetos</a>
+      <a href="#contatos" class="header-text">Contato</a>
     </header>
 
-    <!-- Seção Início -->
-    <section id="inicio" class="section-about">
-      <div class="section-about-div">
-        <h1 class="section-about-title">OLÁ, SEJA BEM-VINDO</h1>
-        <p class="section-about-subtitle">
-          Sou desenvolvedor Full Stack com experiência em React.js, Tailwind,
-          MUI e Python/Django.<br />
-          Já atuei no desenvolvimento de sistemas de gestão e ERP, criando
-          interfaces Web e APIs REST. <br />
-          Busco evoluir na área para ter novas oportunidades e me desenvolver
-          como profissional.
+    <!-- Seção Hero -->
+    <section id="inicio" class="section-hero">
+      <div class="hero-content">
+        <span class="hero-greeting">Olá, eu sou Mateus Rumão</span>
+        <h1 class="hero-title gradient-text">
+          Transformando Ideias em Experiências Digitais
+        </h1>
+        <p class="hero-subtitle">
+          Desenvolvedor Full Stack especializado na criação de aplicações web
+          modernas, escaláveis e centradas no usuário.
         </p>
+        <a href="#projetos" class="hero-btn">Ver Meus Projetos</a>
       </div>
     </section>
 
-    <div style="background-color: #eeeeee">
-      <!-- Curva -->
-      <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <path d="M0,150 C480,100 960,100 1440,150 L1440,0 L0,0 Z" fill="#000" />
-      </svg>
-    </div>
-
-    <!-- Seção Projetos -->
-    <section id="projetos" class="section-projects">
-      <h1 class="section-projects-title">PROJETOS</h1>
-      <p class="section-projects-subtitle">
-        Aqui você encontrará alguns dos projetos pessoais e de clientes que
-        criamos,<br />
-        cada projeto contendo seu próprio estudo de caso.
-      </p>
-
-      <!-- Projeto -->
-      <div class="project">
-        <div class="carousel-container">
-          <button class="prev" onclick="mudarImagem(-1, this)">&#10094;</button>
-          <div class="carousel">
-            <img
-              src="assets/nk-solucoes/img1.png"
-              alt="Imagem 1"
-              class="carousel-image"
-            />
-            <img
-              src="assets/nk-solucoes/img2.png"
-              alt="Imagem 2"
-              class="carousel-image"
-            />
-            <img
-              src="assets/nk-solucoes/img3.png"
-              alt="Imagem 3"
-              class="carousel-image"
-            />
-            <img
-              src="assets/nk-solucoes/img4.png"
-              alt="Imagem 4"
-              class="carousel-image"
-            />
-            <img
-              src="assets/nk-solucoes/img5.png"
-              alt="Imagem 5"
-              class="carousel-image"
-            />
-            <img
-              src="assets/nk-solucoes/img6.png"
-              alt="Imagem 6"
-              class="carousel-image"
-            />
-          </div>
-          <button class="next" onclick="mudarImagem(1, this)">&#10095;</button>
-        </div>
-
-        <div class="project-details">
-          <h2 class="project-details-title">NK Soluções Inovadoras</h2>
-          <div>
-            <p class="project-details-tecnology">Tecnologias:</p>
-            <p>HTML | CSS | Javascript</p>
-          </div>
-          <p class="project-details-description">
-            Desenvolvemos um site estático para a Nk Soluções Inovadoras, com o
-            objetivo de apresentar seus serviços de automação residencial de
-            forma clara e funcional. Utilizando HTML, CSS e JavaScript, criamos
-            uma plataforma responsiva e de fácil navegação, com informações
-            sobre a empresa, seus serviços e contatos, atendendo às necessidades
-            do cliente e proporcionando uma excelente experiência ao usuário.
+    <!-- Seção Sobre Mim -->
+    <section id="sobre" class="section-about">
+      <h2 class="section-title gradient-text">Sobre Mim</h2>
+      <div class="about-container">
+        <div class="about-text">
+          <p>
+            Sou um Desenvolvedor Full Stack apaixonado pelo desenvolvimento de
+            aplicações web, especializado em construir interfaces intuitivas,
+            responsivas e focadas na usabilidade. No Front-End, utilizo ReactJS
+            e o ecossistema moderno para criar experiências fluidas. No
+            Back-End, desenvolvo com Python e Django soluções robustas, assim
+            como APIs RESTful escaláveis, seguras e de alto desempenho.
           </p>
-
-          <div class="project-details-footer">
-            <a
-              href="https://github.com/mtsferreira/portfolio.github.io"
-              target="_blank"
-              class="project-details-button"
-              >Github</a
-            >
-          </div>
+          <p>
+            Tenho uma sólida vivência na criação de layouts para sistemas
+            complexos, priorizando sempre a experiência do usuário e a segurança
+            da informação. Além disso, atuei fortemente na construção de APIs
+            preparadas para altíssimo volume de dados e com regras de negócio
+            profundamente estruturadas, aproveitando ferramentas como Django
+            REST Framework e projetando ecossistemas multitenant.
+          </p>
+          <p>
+            Atualmente atuo também como Líder Técnico (Tech Lead) e Mentor,
+            conduzindo projetos de desenvolvimento de ponta a ponta
+            (end-to-end). Sou exigente com a definição de padrões arquiteturais
+            e boas práticas de código, garantindo que as entregas se destaquem
+            pela performance, legibilidade e escalabilidade sustentável a longo
+            prazo.
+          </p>
+          <p>
+            Expandindo minhas competências para o universo mobile, possuo
+            experiência tangível com React Native utilizando Expo, integrando
+            aplicativos robustos, como sistemas de agendamento, a APIs sob
+            medida desenvolvidas com Node.js e Express, assegurando a
+            comunicação perfeita e eficaz entre Back-End e Front-End.
+          </p>
         </div>
       </div>
-
-      <!-- Projeto -->
-      <div class="project">
-        <div class="carousel-container">
-          <button class="prev" onclick="mudarImagem(-1, this)">&#10094;</button>
-          <div class="carousel">
-            <img
-              src="assets/gestao-web/img1.png"
-              alt="Imagem 1"
-              class="carousel-image"
-            />
-            <img
-              src="assets/gestao-web/img2.png"
-              alt="Imagem 2"
-              class="carousel-image"
-            />
-            <img
-              src="assets/gestao-web/img3.png"
-              alt="Imagem 3"
-              class="carousel-image"
-            />
-          </div>
-          <button class="next" onclick="mudarImagem(1, this)">&#10095;</button>
-        </div>
-
-        <div class="project-details">
-          <h2 class="project-details-title">Gestão Web</h2>
-          <div>
-            <p class="project-details-tecnology">Tecnologias:</p>
-            <p>Frontend: NextJs | MUI | Tailwind</p>
-            <p>Backend: Python | Django | SqlServer | ServiceBus</p>
-          </div>
-          <p class="project-details-description">
-            Aplicação web desenvolvida em React + Next.js, voltada para a gestão
-            operacional e análise de dados. O sistema conta com uma interface
-            moderna, navegação estruturada em abas e múltiplos módulos que
-            permitem visualizar e realizar procedimentos, realizar operações e
-            interagir com dados de forma simples e eficiente. Cada um dos
-            módulos focado em um procedimento específico com interface intuitiva
-            e de fácil entendimento.
-          </p>
-
-          <div class="project-details-footer">
-            <a
-              href="https://github.com/mtsferreira/portfolio.github.io"
-              target="_blank"
-              class="project-details-button"
-              >Github</a
-            >
-          </div>
-        </div>
-      </div>
-
-      <!-- Projeto -->
-      <div class="project">
-        <div class="carousel-container">
-          <button class="prev" onclick="mudarImagem(-1, this)">&#10094;</button>
-          <div class="carousel">
-            <img
-              src="assets/livechat/login.png"
-              alt="Imagem 1"
-              class="carousel-image"
-            />
-            <img
-              src="assets/livechat/register.png"
-              alt="Imagem 2"
-              class="carousel-image"
-            />
-            <img
-              src="assets/livechat/chat.png"
-              alt="Imagem 3"
-              class="carousel-image"
-            />
-          </div>
-          <button class="next" onclick="mudarImagem(1, this)">&#10095;</button>
-        </div>
-
-        <div class="project-details">
-          <h2 class="project-details-title">LiveChat</h2>
-          <div>
-            <p class="project-details-tecnology">Tecnologias:</p>
-            <p>Frontend: NextJs | Tailwind</p>
-            <p>Backend: Python | Django | Channels | SQLite</p>
-          </div>
-          <p class="project-details-description">
-            LiveChat é um aplicativo de chat em tempo real que permite que os
-            usuários interajam com outros usuários através de uma interface
-            simples e intuitiva. Possui sistema de login com autenticação,
-            criação de novas contas e chat em tempo real utilizando socket com
-            django channels.
-          </p>
-
-          <div class="project-details-footer">
-            <a
-              href="https://github.com/mtsferreira/LiveChat"
-              target="_blank"
-              class="project-details-button"
-              >Github</a
-            >
-          </div>
-        </div>
-      </div>
-
-      <!-- Projeto -->
-      <!-- <div class="project">
-        <div class="carousel-container">
-          <button class="prev" onclick="mudarImagem(-1, this)">&#10094;</button>
-          <div class="carousel">
-            <img
-              src="assets/painel-controle-logistico/img1.png"
-              alt="Imagem 1"
-              class="carousel-image"
-            />
-            <img
-              src="assets/painel-controle-logistico/img2.png"
-              alt="Imagem 2"
-              class="carousel-image"
-            />
-            <img
-              src="assets/painel-controle-logistico/img3.png"
-              alt="Imagem 3"
-              class="carousel-image"
-            />
-            <img
-              src="assets/painel-controle-logistico/img4.png"
-              alt="Imagem 4"
-              class="carousel-image"
-            />
-            <img
-              src="assets/painel-controle-logistico/img5.png"
-              alt="Imagem 5"
-              class="carousel-image"
-            />
-            <img
-              src="assets/painel-controle-logistico/img6.png"
-              alt="Imagem 6"
-              class="carousel-image"
-            />
-          </div>
-          <button class="next" onclick="mudarImagem(1, this)">&#10095;</button>
-        </div>
-
-        <div class="project-details">
-          <h2 class="project-details-title">Painel de Controle Logístico</h2>
-          <div>
-            <p class="project-details-tecnology">Tecnologias:</p>
-            <p>Frontend: ReactJs | MUI | Tailwind</p>
-            <p>Backend: Python | Django | SqlServer</p>
-          </div>
-          <p class="project-details-description">
-            Painel de Controle Logístico é um sistema para gestão de entradas e
-            movimentação de mercadorias. Permite o controle de notas fiscais,
-            pedidos de compra, romaneios e ações sobre itens de estoque, como
-            perdas, inventário e solicitações. Ideal para organizar e
-            centralizar processos logísticos de forma prática e eficiente.
-          </p>
-
-          <div class="project-details-footer">
-            <a
-              href="https://github.com/mtsferreira/portfolio.github.io"
-              target="_blank"
-              class="project-details-button"
-              >Github</a
-            >
-          </div>
-        </div>
-      </div> -->
     </section>
-    <!----------->
 
-    <div style="background-color: #eeeeee; margin-bottom: -5px">
-      <!-- Curva -->
-      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
-        <path d="M0,0 C480,50 960,50 1440,0 L1440,150 L0,150 Z" fill="#000" />
-      </svg>
-    </div>
+    <!-- Seção Experiência -->
+    <section id="experiencia" class="section-experience">
+      <h2 class="section-title gradient-text">Experiência</h2>
+
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">ACOM Sistemas</h3>
+            <p class="timeline-subtitle">
+              Líder Técnico & Full Stack Developer | 2024 - Presente
+            </p>
+            <div class="timeline-text">
+              <p>
+                Líder Técnico (Tech Lead) e Desenvolvedor Full Stack (React &
+                Python/Django) de um sistema ERP robusto para o setor de food
+                service e distribuição, gerenciando todo o ciclo de vida, desde
+                o design da arquitetura até o deployment.
+              </p>
+              <p>
+                Projetei e desenvolvi interfaces modernas e intuitivas
+                utilizando TypeScript, MUI e Tailwind, consumindo APIs com
+                Axios. Implementei a manipulação segura de dados com Next.js
+                Server Actions e uma camada BFF (Backend for Frontend), evitando
+                a exposição direta de requisições de API e informações sensíveis
+                no lado do cliente (client-side).
+              </p>
+              <p>
+                Projetei e desenvolvi APIs RESTful seguras utilizando Django,
+                com foco em alta performance e confiabilidade. Construí soluções
+                de back-end escaláveis utilizando bancos de dados SQL e NoSQL.
+              </p>
+              <p>
+                Liderei a migração de um sistema legado em Delphi para uma
+                tecnologia web moderna em arquitetura multitenant, além de
+                construir/manter pipelines de CI/CD no Azure, gerenciar Code
+                Reviews constantes e desenvolver sistemas de chat realtime via
+                Socket.io com integrações à IA do n8n.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Seção Habilidades -->
     <section id="habilidades" class="section-skills">
-      <h1 class="section-skills-title">HABILIDADES</h1>
+      <h2 class="section-title gradient-text">Minhas Habilidades</h2>
 
-      <div class="skills-list">
-        <div class="skill">
-          <img
-            class="skill-image"
-            src="assets/skills/react.png"
-            alt="ReactJs"
-          />
-          <h1 class="skill-title">ReactJS</h1>
+      <div class="skills-grid">
+        <!-- React Ecosystem -->
+        <div class="skill-card">
+          <div class="skill-icon-wrapper">
+            <img
+              src="assets/skills/react.png"
+              alt="React & Next.js"
+              onerror="
+                this.src =
+                  'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg'
+              "
+            />
+          </div>
+          <h3 class="skill-title">React & Next.js</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Material UI (MUI)</span>
+            <span class="skill-tag">React Native / Expo</span>
+          </div>
         </div>
 
-        <div class="skill">
-          <img class="skill-image" src="assets/skills/node.png" alt="Node" />
-          <h1 class="skill-title">Node.js</h1>
+        <!-- Python Ecosystem -->
+        <div class="skill-card">
+          <div class="skill-icon-wrapper">
+            <img
+              src="assets/skills/python.png"
+              alt="Python & Django"
+              onerror="
+                this.src =
+                  'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg'
+              "
+            />
+          </div>
+          <h3 class="skill-title">Python & Django</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Django REST Framework</span>
+            <span class="skill-tag">Django Channels</span>
+            <span class="skill-tag">Celery</span>
+            <span class="skill-tag">Azure Service Bus</span>
+            <span class="skill-tag">Multitenancy</span>
+          </div>
         </div>
 
-        <div class="skill">
-          <img
-            class="skill-image"
-            src="assets/skills/python.png"
-            alt="Python"
-          />
-          <h1 class="skill-title">Python</h1>
+        <!-- Node Ecosystem -->
+        <div class="skill-card">
+          <div class="skill-icon-wrapper">
+            <img
+              src="assets/skills/node.png"
+              alt="Node.js & NestJS"
+              onerror="
+                this.src =
+                  'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg'
+              "
+            />
+          </div>
+          <h3 class="skill-title">Node.js Ecosystem</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">NestJS</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">Prisma ORM</span>
+            <span class="skill-tag">Socket.io</span>
+          </div>
         </div>
 
-        <div class="skill">
-          <img
-            class="skill-image"
-            src="assets/skills/javascript.png"
-            alt="Javascript"
-          />
-          <h1 class="skill-title">Javascript</h1>
+        <!-- Banco de Dados -->
+        <div class="skill-card">
+          <div class="skill-icon-wrapper">
+            <img
+              src="assets/skills/database.png"
+              alt="Banco de Dados"
+              onerror="
+                this.src =
+                  'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqldeveloper/sqldeveloper-original.svg'
+              "
+            />
+          </div>
+          <h3 class="skill-title">Banco de Dados</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- Docker -->
+        <div class="skill-card">
+          <div class="skill-icon-wrapper">
+            <img
+              src="assets/skills/docker.png"
+              alt="Docker"
+              onerror="
+                this.src =
+                  'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg'
+              "
+            />
+          </div>
+          <h3 class="skill-title">Docker & Contêineres</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Contêineres</span>
+          </div>
+        </div>
+
+        <!-- CI/CD & Infraestrutura -->
+        <div class="skill-card">
+          <div class="skill-icon-wrapper">
+            <img
+              src="assets/skills/azure.png"
+              alt="Azure e CI/CD"
+              onerror="
+                this.src =
+                  'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg'
+              "
+            />
+          </div>
+          <h3 class="skill-title">CI/CD & Infraestrutura</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">CI/CD Azure</span>
+            <span class="skill-tag">Pipelines</span>
+            <span class="skill-tag">Releases</span>
+            <span class="skill-tag">Git Flow</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <div style="background-color: #000; margin: 0; padding: 0">
-      <!-- Curva para baixo -->
-      <svg
-        viewBox="0 0 1440 50"
-        preserveAspectRatio="none"
-        style="display: block; width: 100%; height: 50px; margin: 0"
-      >
-        <path d="M0,0 C480,50 960,50 1440,0 L1440,50 L0,50 Z" fill="#eee" />
-      </svg>
-    </div>
+    <!-- Seção Projetos -->
+    <section id="projetos" class="section-projects">
+      <h2 class="section-title gradient-text">Projetos</h2>
+      <div class="projects-container">
+        <!-- Projeto 1: NK Soluções -->
+        <div class="project-row">
+          <div class="carousel-container" id="carousel-nk">
+            <button
+              class="carousel-btn prev"
+              onclick="mudarImagem(-1, 'carousel-nk')"
+            >
+              &#10094;
+            </button>
+            <div class="carousel" data-index="0">
+              <img
+                src="assets/nk-solucoes/img1.png"
+                alt="Imagem 1"
+                class="carousel-image"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/600x400?text=Imagem+NK+Solucoes+1'
+                "
+              />
+              <img
+                src="assets/nk-solucoes/img2.png"
+                alt="Imagem 2"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+              <img
+                src="assets/nk-solucoes/img3.png"
+                alt="Imagem 3"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+              <img
+                src="assets/nk-solucoes/img4.png"
+                alt="Imagem 4"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+              <img
+                src="assets/nk-solucoes/img5.png"
+                alt="Imagem 5"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+              <img
+                src="assets/nk-solucoes/img6.png"
+                alt="Imagem 6"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <button
+              class="carousel-btn next"
+              onclick="mudarImagem(1, 'carousel-nk')"
+            >
+              &#10095;
+            </button>
+            <div class="carousel-dots">
+              <!-- JS will append dots here automatically based on image count -->
+            </div>
+          </div>
+
+          <div class="project-info">
+            <h3 class="project-title">NK Soluções Inovadoras</h3>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <p class="project-desc">
+              Desenvolvemos um site estático para a Nk Soluções Inovadoras, com
+              o objetivo de apresentar seus serviços de automação residencial de
+              forma clara e funcional. Criamos uma plataforma responsiva e de
+              fácil navegação, focando em uma excelente experiência do usuário e
+              otimização para todos os dispositivos.
+            </p>
+            <a
+              href="https://github.com/mtsferreira/portfolio.github.io"
+              target="_blank"
+              class="project-btn"
+            >
+              Ver no GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Projeto 2: Gestão Web -->
+        <div class="project-row">
+          <div class="carousel-container" id="carousel-gestao">
+            <button
+              class="carousel-btn prev"
+              onclick="mudarImagem(-1, 'carousel-gestao')"
+            >
+              &#10094;
+            </button>
+            <div class="carousel" data-index="0">
+              <img
+                src="assets/gestao-web/img1.png"
+                alt="Imagem 1"
+                class="carousel-image"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/600x400?text=Gestao+Web+1'
+                "
+              />
+              <img
+                src="assets/gestao-web/img2.png"
+                alt="Imagem 2"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+              <img
+                src="assets/gestao-web/img3.png"
+                alt="Imagem 3"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <button
+              class="carousel-btn next"
+              onclick="mudarImagem(1, 'carousel-gestao')"
+            >
+              &#10095;
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+
+          <div class="project-info">
+            <h3 class="project-title">Gestão Web ERP</h3>
+            <div class="project-tech">
+              <span>Next.js</span>
+              <span>MUI</span>
+              <span>Tailwind</span>
+              <span>Django</span>
+              <span>SQL Server</span>
+              <span>Service Bus</span>
+            </div>
+            <p class="project-desc">
+              Aplicação web robusta voltada para gestão operacional e análise de
+              dados. Oferece interface moderna estruturada em módulos,
+              permitindo visualizações aprofundadas e controle de processos, com
+              foco em simplicidade na manipulação de informações sensíveis via
+              backend isolado no padrão BFF.
+            </p>
+            <a
+              href="https://github.com/mtsferreira/portfolio.github.io"
+              target="_blank"
+              class="project-btn"
+            >
+              Ver no GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Projeto 3: LiveChat -->
+        <div class="project-row">
+          <div class="carousel-container" id="carousel-chat">
+            <button
+              class="carousel-btn prev"
+              onclick="mudarImagem(-1, 'carousel-chat')"
+            >
+              &#10094;
+            </button>
+            <div class="carousel" data-index="0">
+              <img
+                src="assets/livechat/login.png"
+                alt="Imagem Login"
+                class="carousel-image"
+                onerror="
+                  this.src =
+                    'https://via.placeholder.com/600x400?text=LiveChat+1'
+                "
+              />
+              <img
+                src="assets/livechat/register.png"
+                alt="Imagem Registro"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+              <img
+                src="assets/livechat/chat.png"
+                alt="Imagem Chat"
+                class="carousel-image"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <button
+              class="carousel-btn next"
+              onclick="mudarImagem(1, 'carousel-chat')"
+            >
+              &#10095;
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+
+          <div class="project-info">
+            <h3 class="project-title">LiveChat Application</h3>
+            <div class="project-tech">
+              <span>Next.js</span>
+              <span>Tailwind CSS</span>
+              <span>Django Channels</span>
+              <span>WebSockets</span>
+              <span>SQLite</span>
+            </div>
+            <p class="project-desc">
+              Aplicativo de comunicação em tempo real desenvolvido com Django
+              Channels e Next.js. Implementa um sistema seguro de autenticação e
+              registro, permitindo salas de bate-papo dinâmicas utilizando
+              conexões WebSocket de baixa latência e persistindo dados via
+              SQLite.
+            </p>
+            <a
+              href="https://github.com/mtsferreira/LiveChat"
+              target="_blank"
+              class="project-btn"
+            >
+              Ver no GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Para adicionar mais projetos, basta copiar o bloco .project-row e trocar o ID do carousel-container -->
+      </div>
+    </section>
 
     <!-- Seção Contatos -->
     <section id="contatos" class="section-contacts">
-      <a href="https://wa.me/+5541997771044" target="_blank">
-        <img src="assets/icons/whats.png" alt="WhatsApp" class="icon" />
-      </a>
-      <a href="mailto:mtsferreira46@gmail.com" target="_blank">
-        <img src="assets/icons/gmail.png" alt="Gmail" class="icon" />
-      </a>
-      <a href="https://github.com/mtsferreira" target="_blank">
-        <img src="assets/icons/git.png" alt="GitHub" class="icon" />
-      </a>
+      <h2 class="section-title gradient-text" style="margin-bottom: 2rem">
+        Entre em Contato
+      </h2>
+      <div class="contacts-container">
+        <a
+          href="https://wa.me/+5541997771044"
+          target="_blank"
+          class="contact-link"
+        >
+          <img
+            src="assets/icons/whats.png"
+            alt="WhatsApp"
+            onerror="
+              this.src =
+                'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/whatsapp/whatsapp-original.svg'
+            "
+          />
+        </a>
+        <a
+          href="mailto:mtsferreira46@gmail.com"
+          target="_blank"
+          class="contact-link"
+        >
+          <img
+            src="assets/icons/gmail.png"
+            alt="Gmail"
+            onerror="
+              this.src =
+                'data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'white\'><path d=\'M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z\'/></svg>'
+            "
+          />
+        </a>
+        <a
+          href="https://github.com/mtsferreira"
+          target="_blank"
+          class="contact-link"
+        >
+          <img
+            src="assets/icons/git.png"
+            alt="GitHub"
+            onerror="
+              this.src =
+                'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg'
+            "
+          />
+        </a>
+      </div>
     </section>
 
     <footer class="footer">
-      © 2025 Mateus Rumão - Todos os direitos reservados
+      <p>© 2026 Mateus Rumão - Todos os direitos reservados</p>
     </footer>
 
+    <!-- Carousel Logic -->
     <script>
-      function mudarImagem(direcao, button) {
-        const carousel = button
-          .closest(".carousel-container")
-          .querySelector(".carousel");
-        const imagens = carousel.querySelectorAll(".carousel-image");
-        let indexImagem = parseInt(carousel.getAttribute("data-index")) || 0;
+      // Initialize dynamic dots for each carousel
+      document.addEventListener("DOMContentLoaded", () => {
+        const carousels = document.querySelectorAll(".carousel-container");
 
-        const totalImagens = imagens.length;
+        carousels.forEach((container) => {
+          const id = container.id;
+          const carousel = container.querySelector(".carousel");
+          // Only count visible images
+          const images = Array.from(
+            carousel.querySelectorAll(".carousel-image"),
+          ).filter((img) => img.style.display !== "none");
+          const dotsContainer = container.querySelector(".carousel-dots");
+
+          if (!dotsContainer) return;
+
+          // Clear dots
+          dotsContainer.innerHTML = "";
+
+          images.forEach((_, index) => {
+            const dot = document.createElement("div");
+            dot.classList.add("dot");
+            if (index === 0) dot.classList.add("active");
+            dot.onclick = () => irParaImagem(index, id);
+            dotsContainer.appendChild(dot);
+          });
+        });
+      });
+
+      function atualizarCarrossel(id, index) {
+        const container = document.getElementById(id);
+        const carousel = container.querySelector(".carousel");
+        const dots = container.querySelectorAll(".dot");
+
+        carousel.setAttribute("data-index", index);
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+
+        dots.forEach((dot, i) => {
+          if (i === index) dot.classList.add("active");
+          else dot.classList.remove("active");
+        });
+      }
+
+      function mudarImagem(direcao, id) {
+        const container = document.getElementById(id);
+        const carousel = container.querySelector(".carousel");
+
+        // Count only visible images that didn't error out
+        const images = Array.from(
+          carousel.querySelectorAll(".carousel-image"),
+        ).filter((img) => img.style.display !== "none");
+        const totalImagens = images.length;
+        if (totalImagens === 0) return;
+
+        let indexImagem = parseInt(carousel.getAttribute("data-index")) || 0;
         indexImagem = (indexImagem + direcao + totalImagens) % totalImagens;
 
-        carousel.setAttribute("data-index", indexImagem);
+        atualizarCarrossel(id, indexImagem);
+      }
 
-        carousel.style.transform = `translateX(-${indexImagem * 100}%)`;
+      function irParaImagem(index, id) {
+        atualizarCarrossel(id, index);
       }
     </script>
   </body>

@@ -1,52 +1,101 @@
+/* Carousel Styles improved for modern portfolio */
+
 .carousel-container {
   position: relative;
-  width: 100%; 
+  width: 100%;
   padding: 0;
   overflow: hidden;
-  border-radius: 20px;
-  border: 2px solid #8e44ad;
+  border-radius: 16px;
+  background-color: #000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.carousel-container::after {
+  content: "";
+  display: block;
+  padding-bottom: 60%; /* Aspect ratio for uniform sizing, adjust as needed */
 }
 
 .carousel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   display: flex;
-  transition: transform 0.5s ease;
-  width: auto; /* Deixe a largura do carrossel se ajustar ao conteúdo das imagens */
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .carousel-image {
-  max-width: 100%; /* Imagens não podem ultrapassar o tamanho do container */
-  width: auto; /* Ajuste dinâmico baseado no conteúdo */
-  height: auto; /* Altura automática para manter a proporção */
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
 
-button {
+.carousel-btn {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background-color: rgba(0, 0, 0, 0.5);
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   color: white;
-  border: none;
-  font-size: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 20px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   z-index: 10;
-  border-radius: 25%;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  opacity: 0;
+}
+
+.carousel-container:hover .carousel-btn {
+  opacity: 1;
+}
+
+.carousel-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  box-shadow: 0 0 15px rgba(155, 89, 182, 0.5);
 }
 
 .prev {
-  left: 5px;
-  margin: 0;
-  padding: 0px 10px 0 9px;
-  padding-bottom: 3px;
+  left: 15px;
 }
 
 .next {
-  right: 5px;
-  margin: 0;
-  padding: 0px 9px 0 10px;
-  padding-bottom: 3px;
+  right: 15px;
 }
 
-button:hover {
-  background-color: rgba(0, 0, 0, 0.8);
+/* Dots indicator */
+.carousel-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: var(--primary);
+  transform: scale(1.3);
 }
